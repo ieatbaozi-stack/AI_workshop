@@ -1,0 +1,8 @@
+{
+  "title": "Feature request: add priority to tickets",
+  "labels": ["enhancement", "training"],
+  "bodyFile": "issue-seed.md",
+  "expectedIssueNumber": 42,
+  "writePolicy": "Ask for human confirmation before creating or updating the issue",
+  "mergePolicy": "Do not merge during the lab"
+}
