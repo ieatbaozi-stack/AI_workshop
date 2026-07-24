@@ -1,0 +1,11 @@
+{
+  "name": "servicedesk-lite-training",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/tickets.js && node --check src/server.js && node --check public/app.js && node --check test/tickets.test.js && node --check test/server.test.js",
+    "start": "node src/server.js"
+  }
+}

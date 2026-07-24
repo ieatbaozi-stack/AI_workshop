@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ServiceDesk Lite</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Local training application</p>
+        <h1>ServiceDesk Lite</h1>
+        <p>Create synthetic support tickets and review the priority queue.</p>
+      </header>
+
+      <section class="panel">
+        <h2>New ticket</h2>
+        <form id="ticket-form">
+          <label>
+            Title
+            <input name="title" required maxlength="120">
+          </label>
+          <label>
+            Description
+            <textarea name="description" rows="3"></textarea>
+          </label>
+          <label>
+            Severity
+            <select name="severity">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+              <option value="critical">Critical</option>
+            </select>
+          </label>
+          <button type="submit">Add ticket</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="queue-heading">
+          <h2>Priority queue</h2>
+          <button id="refresh-button" class="secondary" type="button">Refresh</button>
+        </div>
+        <ol id="ticket-list" aria-live="polite"></ol>
+      </section>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
